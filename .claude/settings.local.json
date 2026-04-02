@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(sed 's|^| |')",
+      "Bash(ls -1 *.md *.txt *.toml)"
+    ]
+  }
+}
